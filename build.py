@@ -35,6 +35,7 @@ GOAL_BY_ORDER = {
     **{n: "life" for n in [25, 26, 27, 28, 43]},
     44: "money",
     47: "money",
+    48: "create",
 }
 
 AUDIENCE = {

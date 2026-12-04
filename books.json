@@ -1,6 +1,6 @@
 {
   "site": "あおいの本棚",
-  "updated": "2026-11-22",
+  "updated": "2026-12-04",
   "entries": [
     "Kindle出版",
     "Claude活用",
@@ -623,6 +623,19 @@
       "published": null,
       "visible": true,
       "cover": "covers/47.jpg"
+    },
+    {
+      "order": 48,
+      "title": "Museでアプリを作ろう",
+      "entry": "AIツールの基本",
+      "pick": "",
+      "top": false,
+      "blurb": "Museと会話しながら、おみくじやタイマー、ゲームなど5つのアプリを作る",
+      "url": "https://www.amazon.co.jp/dp/B0HTMVL6Z4",
+      "asin": "B0HTMVL6Z4",
+      "published": "2026-12-04",
+      "visible": true,
+      "cover": "covers/48.jpg"
     }
   ]
 }
