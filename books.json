@@ -1,6 +1,6 @@
 {
   "site": "あおいの本棚",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "entries": [
     "Kindle出版",
     "Claude活用",
@@ -636,6 +636,19 @@
       "published": "2026-12-03",
       "visible": true,
       "cover": "covers/48.jpg"
+    },
+    {
+      "order": 49,
+      "title": "Museで占い副業を始めよう",
+      "entry": "占い・英語",
+      "pick": "",
+      "top": false,
+      "blurb": "Museの無料枠で、タロット・数秘術のアプリや鑑定書、占いのホームページを作る",
+      "url": "https://www.amazon.co.jp/dp/B0HTYYZ7T7",
+      "asin": "B0HTYYZ7T7",
+      "published": "2026-12-05",
+      "visible": true,
+      "cover": "covers/49.jpg"
     }
   ]
 }
