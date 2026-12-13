@@ -1,6 +1,6 @@
 {
   "site": "あおいの本棚",
-  "updated": "2026-12-06",
+  "updated": "2026-12-14",
   "entries": [
     "Kindle出版",
     "Claude活用",
@@ -649,6 +649,45 @@
       "published": "2026-12-05",
       "visible": true,
       "cover": "covers/49.jpg"
+    },
+    {
+      "order": 50,
+      "title": "ChatGPTで稼げる占い師になろう 漫画版",
+      "entry": "占い・英語",
+      "pick": "",
+      "top": false,
+      "blurb": "育児中の会社員が四柱推命を学び、AIを使って初めての鑑定を届ける物語",
+      "url": "https://www.amazon.co.jp/dp/B0HTNXN686",
+      "asin": "B0HTNXN686",
+      "published": "2026-12-13",
+      "visible": true,
+      "cover": "covers/50.jpg"
+    },
+    {
+      "order": 51,
+      "title": "Nano Banana 3でAI漫画を描きまくれ",
+      "entry": "画像生成",
+      "pick": "",
+      "top": false,
+      "blurb": "Gemini NotebookでAI漫画を描き、Kindleで出版するまでの流れを知る",
+      "url": "https://www.amazon.co.jp/dp/B0HVWH78P9",
+      "asin": "B0HVWH78P9",
+      "published": "2026-12-13",
+      "visible": true,
+      "cover": "covers/51.jpg"
+    },
+    {
+      "order": 52,
+      "title": "Museでnoteを書こう！",
+      "entry": "note",
+      "pick": "",
+      "top": false,
+      "blurb": "Museで記事を積み上げ、最初の有料noteを出すまでの進め方を知る",
+      "url": "https://www.amazon.co.jp/dp/B0HVTGQMY8",
+      "asin": "B0HVTGQMY8",
+      "published": "2026-12-12",
+      "visible": true,
+      "cover": "covers/52.jpg"
     }
   ]
 }

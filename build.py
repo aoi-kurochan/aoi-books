@@ -37,6 +37,9 @@ GOAL_BY_ORDER = {
     47: "money",
     48: "create",
     49: "skill",
+    50: "skill",
+    51: "create",
+    52: "share",
 }
 
 AUDIENCE = {
